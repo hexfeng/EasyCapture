@@ -1,0 +1,15 @@
+.settings-shell { display: grid; grid-template-columns: 240px minmax(0, 760px); min-height: 100vh; }
+aside { padding: 24px; border-right: 1px solid var(--border); background: var(--surface); }
+aside nav { display: grid; gap: 6px; margin-top: 32px; }
+aside nav a { padding: 10px 12px; border-radius: 8px; color: var(--muted); text-decoration: none; font-size: 13px; }
+aside nav a:hover { color: var(--text); background: var(--accent-soft); }
+.settings-content { padding: 34px 42px 64px; }
+.settings-content header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 24px; }
+h1 { margin: 0; font-size: 24px; letter-spacing: -0.03em; }
+.settings-group { overflow: hidden; margin-bottom: 18px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
+.setting { display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 64px; padding: 14px 16px; border: 0; border-bottom: 1px solid var(--border); background: transparent; text-align: left; }
+.setting:last-child { border-bottom: 0; }.setting strong{font-size:13px}.setting small{display:block;margin-top:6px;color:var(--muted);font-size:12px;line-height:1.5}
+.switch-row { cursor: pointer; }.switch{position:relative;width:40px;height:23px;border-radius:14px;background:#c8ced8;transition:.15s}.switch span{position:absolute;top:3px;left:3px;width:17px;height:17px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.24);transition:.15s}.switch.on{background:var(--accent)}.switch.on span{transform:translateX(17px)}
+select { min-width: 210px; padding: 8px 10px; border: 1px solid var(--border); border-radius: 7px; background: var(--surface-raised); color: var(--text); }
+.link { border: 0; background: transparent; color: var(--accent); cursor: pointer; }.reset{padding:9px 14px}.privacy{align-items:flex-start}
+@media(max-width:700px){.settings-shell{display:block}aside{border-right:0;border-bottom:1px solid var(--border)}aside nav{display:none}.settings-content{padding:24px 18px}.setting{gap:16px}select{min-width:0;max-width:52%}}

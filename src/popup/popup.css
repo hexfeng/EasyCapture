@@ -1,0 +1,18 @@
+body { width: 360px; min-height: 410px; background: var(--surface); }
+.popup-shell { min-height: 410px; padding: 18px; background: var(--surface); }
+.popup-shell header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+.capture-list { overflow: hidden; border: 1px solid var(--border); border-radius: 10px; }
+.capture-row { display: grid; grid-template-columns: 36px 1fr auto; align-items: center; gap: 12px; width: 100%; min-height: 66px; padding: 10px 13px; border: 0; border-bottom: 1px solid var(--border); background: var(--surface); text-align: left; cursor: pointer; }
+.capture-row:last-child { border-bottom: 0; }
+.capture-row:hover { background: var(--accent-soft); }
+.mode-icon { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 8px; color: var(--accent); border: 1px solid color-mix(in srgb, var(--accent) 55%, var(--border)); font-size: 20px; }
+.mode-copy { display: flex; align-items: center; gap: 7px; }
+.mode-copy strong { font-size: 14px; }
+.mode-copy small { color: var(--accent); font-size: 10px; font-weight: 700; }
+kbd { color: var(--muted); font-family: inherit; font-size: 11px; }
+.settings-row { display: grid; grid-template-columns: 24px 1fr auto; align-items: center; gap: 10px; width: 100%; margin-top: 14px; padding: 13px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); text-align: left; cursor: pointer; }
+.settings-row:hover { background: var(--accent-soft); }
+.error { margin: 12px 0 0; color: var(--danger); font-size: 12px; }
+footer { display: flex; align-items: center; gap: 8px; margin: 18px -18px -18px; padding: 12px 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 11px; }
+footer button { margin-left: auto; border: 0; background: transparent; color: var(--accent); cursor: pointer; }
+.result-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--muted); }.result-dot.ok{background:#1f9d61}.result-dot.bad{background:var(--danger)}

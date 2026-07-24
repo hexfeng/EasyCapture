@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extensionName__",
+  "description": "__MSG_extensionDescription__",
+  "version": "0.1.0",
+  "default_locale": "en",
+  "minimum_chrome_version": "116",
+  "permissions": ["activeTab", "scripting", "downloads", "storage", "offscreen", "clipboardWrite"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "EasyCapture",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "options_page": "settings.html",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "commands": {
+    "capture-region": {
+      "suggested_key": {"default": "Alt+Shift+1", "mac": "Command+Shift+1"},
+      "description": "__MSG_captureRegion__"
+    },
+    "capture-visible": {
+      "suggested_key": {"default": "Alt+Shift+2", "mac": "Command+Shift+2"},
+      "description": "__MSG_captureVisible__"
+    },
+    "capture-fullpage": {
+      "suggested_key": {"default": "Alt+Shift+3", "mac": "Command+Shift+3"},
+      "description": "__MSG_captureFullpage__"
+    }
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}
